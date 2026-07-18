@@ -2,7 +2,7 @@
 #from langchain_classic.memory import ConversationBufferMemory
 from dotenv import load_dotenv
 load_dotenv()
-
+ 
 from langchain_groq import ChatGroq
 import os
 
